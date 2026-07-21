@@ -1,0 +1,55 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Form</title>
+</head>
+<body bgcolor="#79716B">
+    <center>
+        <table border="2" cellpadding="10">
+            <tr bgcolor="#CA3519">
+                <th colspan="2">
+                    <h1><img src="https://img.icons8.com/?size=100&id=jqdd21BAoMXZ&format=png&color=000000" width="50">
+                    Customer Feedback</h1>
+                </th> 
+                <tr>   
+            <tr bgcolor="#E1712B">
+                <td>
+    <form>
+        <p>Rate Your Experience:</p>
+        <input type="radio" id="excellent" name="experience" value="excellent" required>
+        <label for="excellent">Excellent</label>
+        <input type="radio" id="good" name="experience" value="good" required>
+        <label for="good">Good</label>
+        <input type="radio" id="fair" name="experience" value="fair" required>
+        <label for="fair">Fair</label>
+        <input type="radio" id="poor" name="experience" value="poor" required>
+        <label for="poor">Poor</label><br><br>
+
+        <label for="comment">Your Feedback (Optional):</label><br>
+        <textarea id="comment" name="comment" rows="4" cols="50" optional></textarea><br><br>
+
+        <label for="email">Contact Email:</label><br>
+        <input type="email" id="email" name="email" optional><br><br>
+         
+        <label for="find">How did you find out about us?</label><br>
+        <select id="find" name="find" optional>
+            <option value="insta">Instagram</option>
+            <option value="facebook">Facebook</option>
+            <option value="our">Our Website</option>
+            <option value="friend">Friend</option>
+            <option value="advertisement">Advertisement</option>
+            <option value="other">Other</option>
+        </select><br><br>
+
+        <p>Would you like to be notified about future updates?</p>
+        <input type="radio" id="yes" name="notification" value="yes" required>
+        <label for="yes">Yes</label>
+        <input type="radio" id="no" name="notification" value="no" required>
+        <label for="no">No</label><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+    </td></tr>
+    </table>
+    </body>
+    </html>
